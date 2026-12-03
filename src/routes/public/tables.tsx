@@ -25,7 +25,7 @@ function TableReservationsPage() {
   // New Booking Form
   const [guestName, setGuestName] = useState("");
   const [phone, setPhone] = useState("+91 ");
-  const [email, setEmail] = useState("");
+  const [email] = useState("");
   const [tableNumber, setTableNumber] = useState(301);
   const [guests, setGuests] = useState(4);
   const [date, setDate] = useState("2026-12-03");
