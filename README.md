@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="110" alt="Saffron & Salt Admin Logo" src="https://github.com/user-attachments/assets/3f8f5319-74a3-4025-8e09-337f47468342" />
+  <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/71478626-dc3b-4b2d-be69-c0d4902496ee" />
 
   <h1>Saffron & Salt — Admin Panel</h1>
   <h3>A modern restaurant operations, order & table management dashboard</h3>
