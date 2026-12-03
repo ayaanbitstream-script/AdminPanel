@@ -1,6 +1,5 @@
 <div align="center">
-  ![Uploading logo.png…]()
-
+  <img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/71478626-dc3b-4b2d-be69-c0d4902496ee" />
 
   <h1>Saffron & Salt — Admin Panel</h1>
   <h3>A modern restaurant operations, order & table management dashboard</h3>
