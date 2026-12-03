@@ -9,7 +9,7 @@ function RouteComponent() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    navigate({ to: "/public" });
+    navigate({ to: "/auth/login" });
   }, [navigate]);
 
   return null;
